@@ -33,8 +33,8 @@ func Task2() int {
 
 func CheckPassports(pattern string) int {
 	validPassports := 0
+	r := regexp.MustCompile(pattern)
 	for _, passport := range GetPassports() {
-		r := regexp.MustCompile(pattern)
 		if len(r.FindAllString(passport, -1)) == 7 {
 			validPassports++
 		}
