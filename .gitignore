@@ -13,3 +13,11 @@
 
 # Dependency directories (remove the comment below to include it)
 # vendor/
+
+# Node (2026 solutions)
+node_modules/
+*.tsbuildinfo
+
+# Editors and macOS
+.idea/
+.DS_Store

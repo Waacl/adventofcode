@@ -1,0 +1,17 @@
+{
+  "name": "adventofcode-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node",
+    "dev": "node --watch",
+    "typecheck": "tsc",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2"
+  }
+}
