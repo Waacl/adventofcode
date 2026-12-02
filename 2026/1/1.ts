@@ -1,7 +1,6 @@
-import { readFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { readFile } from '../utils.ts'
 
-const input = readFileSync(join(import.meta.dirname, 'input.txt'), 'utf-8')
+const input = readFile('1/input.txt')
 const parseIds = (raw: string): number[] =>
   raw
     .split(/\r?\n/)
