@@ -1,6 +1,6 @@
 import { readFile } from '../utils.ts'
 
-const instructions = readFile('2/input.txt').trim()
+const instructions = readFile('2/input.txt')
 const COLORS = 'roygbv'
 const COLOR_COUNT = COLORS.length
 
